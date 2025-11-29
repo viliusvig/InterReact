@@ -1,4 +1,4 @@
-﻿using Microsoft.Extensions.Logging.Abstractions;
+using Microsoft.Extensions.Logging.Abstractions;
 using System.Net;
 using System.Security.Cryptography;
 namespace InterReact;
@@ -31,7 +31,7 @@ public sealed class InterReactOptions
     public bool UseDelayedTicks { get; set; } = true; // default is true!
 
     public ServerVersion ServerVersionMin { get; } = ServerVersion.BOND_ISSUERID;
-    public ServerVersion ServerVersionMax  { get; } = ServerVersion.BOND_ISSUERID;
+    public ServerVersion ServerVersionMax  { get; } = ServerVersion.ORDER_SUBMITTER_FIELD;
     public ServerVersion ServerVersionCurrent { get; internal set; } = ServerVersion.NONE;
     internal bool SupportsServerVersion(ServerVersion version) => version <= ServerVersionCurrent;
     internal void RequireServerVersion(ServerVersion version)
@@ -56,3 +56,4 @@ public sealed class InterReactOptions
             throw new InvalidOperationException("InterReactOptions: invalid MaxRequestsPerSecond.");
     }
 }
+

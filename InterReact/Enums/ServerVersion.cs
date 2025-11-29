@@ -1,4 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
+using System.Diagnostics.CodeAnalysis;
 
 namespace InterReact;
 
@@ -92,5 +92,13 @@ public enum ServerVersion
     PROFESSIONAL_CUSTOMER = 184,
     BOND_ACCRUED_INTEREST = 185,
     INELIGIBILITY_REASONS = 186,
-    RFQ_FIELDS = 187
+    RFQ_FIELDS = 187,
+    MANUAL_ORDER_INDICATOR = 188,
+    CME_RULE_576_COMPLIANCE = 189,
+    ORDER_CANCEL_OBJECT = 190,
+    ERROR_WITH_TIME = 191,
+    ORDER_ALLOCATIONS = 192,
+    CURRENT_TIME_MILLIS = 193,
+    ORDER_SUBMITTER_FIELD = 194
 }
+
